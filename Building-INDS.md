@@ -49,8 +49,7 @@ Building for iOS
 
 - Open the iNDS.xcodeproj
 - Open Xcode preferences, and from the Accounts tab, sign in with your developer account.
-- From the project settings, select your Development Team and update the bundle ID to something unique.
-![pmp174](http://d.pr/i/1grzy)
+- From the project settings, select your Development Team and update the bundle ID to something unique
 - Select **'INDS'** from the Scheme menu
 - Select your connected iOS device from the device menu
 - Hit the Run button.
