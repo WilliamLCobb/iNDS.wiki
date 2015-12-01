@@ -40,7 +40,7 @@ git reset --hard HEAD
 git pull origin master
 ```
 
-If all else fails, delete the Provenance folder and start over. Git is hard if you don't know what you're doing, and I could fill an entire page with git commands, but cloning from scratch is by far the easiest and fastest option when things go wrong.
+If all else fails, delete the INDS folder and start over. Git is hard if you don't know what you're doing, and I could fill an entire page with git commands, but cloning from scratch is by far the easiest and fastest option when things go wrong.
 
 Alternatively, you could use a GUI Git client, like [Github Dektop](https://desktop.github.com/) - but I've never used it so I can't provide instructions.
 
