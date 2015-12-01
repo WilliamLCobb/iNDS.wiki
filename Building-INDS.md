@@ -29,7 +29,7 @@ You should always checkout the latest source code from git so that you benefit f
 Updating Previous Checkouts
 ---------------------------
 
-If you've already cloned the repo and just want to update, run the following command from within the Provenance source folder:
+If you've already cloned the repo and just want to update, run the following command from within the INDS source folder:
 
 `git pull origin master`
 
