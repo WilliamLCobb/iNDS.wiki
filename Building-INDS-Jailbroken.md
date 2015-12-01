@@ -5,6 +5,7 @@ If you're jailbroken, please add the following source: http://www.williamlcobb.c
 Download iNDS from the repository.
 
 Option 2: Compile and install iNDS using the Makefile (Jailbroken users only!)
+===================
 
 Clone the iNDS Git repository. You may do this from a Terminal instance with the command git clone https://github.com/williamlcobb/iNDS.git, or from a Git frontend like SourceTree.
 
