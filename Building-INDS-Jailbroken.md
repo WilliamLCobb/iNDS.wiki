@@ -11,7 +11,7 @@ Clone the iNDS Git repository. You may do this from a Terminal instance with the
 
 If you have not yet opened a Terminal instance, do so now.
 
-Make sure 'THEOS_DEVICE_IP'is defined. You can do so by running export 'THEOS_DEVICE_IP=<your iOS device's IP address>'.
+Make sure ' THEOS_DEVICE_IP 'is defined. You can do so by running export 'THEOS_DEVICE_IP=<your iOS device's IP address>'.
 
 cd to the cloned "iNDS" folder, and run make install.
 
