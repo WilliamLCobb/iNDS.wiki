@@ -54,6 +54,7 @@ Building for iOS
 ![](http://i166.photobucket.com/albums/u85/pmp174/Screen%20Shot%2086_zpsvuhi1sbe.png)
 - Select **'INDS'** from the Scheme menu
 - Select your connected iOS device from the device menu
+- make sure you are using the Release configuration 
 - Hit the Run button.
 - You might see a message saying there are no signing identities found. Just press "Fix it" and rebuild.
 - INDS will compile and run on your iOS device.
