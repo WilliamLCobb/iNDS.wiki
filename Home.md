@@ -4,3 +4,6 @@
 
 [Building INDS Jailbroken](https://github.com/WilliamLCobb/iNDS/wiki/Building-INDS-Jailbroken)
 -----------------------
+
+[Importing Roms](https://github.com/WilliamLCobb/iNDS/wiki/Importing-Roms)
+-----------------------
