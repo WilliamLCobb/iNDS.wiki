@@ -7,3 +7,6 @@
 
 [Importing Roms](https://github.com/WilliamLCobb/iNDS/wiki/Importing-Roms)
 -----------------------
+
+[Possible Issues](https://github.com/WilliamLCobb/iNDS/wiki/Possible-issues)
+-----------------------
