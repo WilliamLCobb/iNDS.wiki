@@ -11,7 +11,7 @@ Contents
 Requirements
 ============
 
-- A Mac, preferably running the latest version of OS X (currently 10.11.x El Capitan)
+- A Mac, preferably running the latest version of OS X
 - Xcode 7+
 - iOS 9 SDK 
 - [Free Apple Developer Account](http://developer.apple.com)
