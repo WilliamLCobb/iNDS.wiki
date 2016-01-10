@@ -11,7 +11,7 @@ Contents
 Requirements
 ============
 
-- A Mac, OS X VM, or hackintosh (Preferably running the latest version of OS X)
+- A Computer running OSX (Preferably running the latest version of OS X)
 - Xcode 7+
 - iOS 9 SDK 
 - [Free Apple Developer Account](http://developer.apple.com)
