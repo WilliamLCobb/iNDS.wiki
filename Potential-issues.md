@@ -15,13 +15,14 @@ If your issue is not solved or described above go to the Issues section on iNDS'
 
 Please include the following information:
 
-iOS device
-iOS version
-Jailbreak status
-Download location
-Current iNDS Version
+- iOS device
+- iOS version
+- Jailbreak status
+- Download location
+- Current iNDS Version
+
 Please do not open issues about the following topics:
 
-Slow performance
-Crashing on older devices with 256MB of RAM (Anything prior to iPhone 4 devices.)
+- Slow performance
+- Crashing on older devices with 256MB of RAM (Anything prior to iPhone 4 devices.)
 Your issue ticket will be closed if you fail to follow the above instructions.
