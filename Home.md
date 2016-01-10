@@ -11,3 +11,6 @@ Welcome to the iNDS Wiki, we're here to help you stay on track with using iNDS o
 
 [Potential Issues](https://github.com/WilliamLCobb/iNDS/wiki/Potential-issues)
 -----------------------
+
+[FAQ](https://github.com/WilliamLCobb/iNDS/wiki/FAQ)
+-----------------------
