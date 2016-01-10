@@ -20,4 +20,4 @@ A: Sure there are LOTS. iNDS is actually built from the base of an older project
 
 Q: Why isn't there an emulator for XYZ console on iPhone???
 
-A: Could be that no one has gotten around to making it or that the iPhone isn't powerful enough. Peak around see you can figure out the reason
+A: Could be that no one has gotten around to making it or that IOS devices aren't powerful enough. There is also the possibility that an emulation core doesn't exist for the console since most emulators on IOS are ports of other emulators on computers . (Generally consoles after the 6th generation of gaming are too powerful to be emulated on IOS devices with the exception of the Wii). Peak around see if you can figure out a reason.
