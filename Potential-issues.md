@@ -23,6 +23,6 @@ Please include the following information:
 
 Please do not open issues about the following topics:
 
-- Slow performance
+- Slow performance (Unless within reason)
 - Crashing on older devices with 256MB of RAM (Anything prior to iPhone 4 devices.)
 Your issue ticket will be closed if you fail to follow the above instructions.
