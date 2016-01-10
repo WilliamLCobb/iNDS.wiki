@@ -27,4 +27,7 @@ Please do not open issues about the following topics:
 - Crashing on older devices with 256MB of RAM (Anything prior to iPhone 4 devices.)
 Your issue ticket will be closed if you fail to follow the above instructions.
 
+If you encounter an issue with a specific rom go to https://github.com/WilliamLCobb/iNDS/issues/56 and follow the directions.
+
+
 Please do not make duplicate issue tickets.
