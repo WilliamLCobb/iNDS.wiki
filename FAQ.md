@@ -24,4 +24,4 @@ A: Could be that no one has gotten around to making it or that IOS devices aren'
 
 Q: What website can I use to find roms?
 
-A: Because of legal and ethical reasons which could risk the Developer of this application, we do not give rom websites. This is why the search feature in INDS sends you to Google. There are countless YouTube videos and tutorials which show good examples of Rom websites.
+A: Because of legal and ethical reasons which could risk the Developer of this application, we do not give rom websites. This is why the search feature in INDS sends you to Google. There are countless YouTube videos and tutorials which show good examples of rom websites.
