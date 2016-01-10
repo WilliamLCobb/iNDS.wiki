@@ -1,5 +1,5 @@
 
-[Building INDS for Jailed iOS Devices](https://github.com/WilliamLCobb/iNDS/wiki/Building-INDS)
+[Building INDS for Jailed iOS Devices](https://github.com/WilliamLCobb/iNDS/wiki/Building-INDS-for-Jailed-iDevices)
 -----------------------
 
 [Building INDS for Jailbroken iOS Devices](https://github.com/WilliamLCobb/iNDS/wiki/Building-INDS-Jailbroken)
