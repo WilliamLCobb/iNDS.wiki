@@ -2,7 +2,7 @@ Contents
 ========
 
 - [Requirements](#requirements)
-- [Building INDS](#building-INDS)
+- [Building iNDS](#building-iNDS)
     - [Getting the Source](#getting-the-source)
     - [Updating Previous Checkouts](#updating-previous-checkouts)
     - [Building for iOS](#building-for-ios)
@@ -11,13 +11,13 @@ Contents
 Requirements
 ============
 
-- A Mac, preferably running the latest version of OS X
+- A Mac, OS X VM, or hackintosh (Preferably running the latest version of OS X)
 - Xcode 7+
 - iOS 9 SDK 
 - [Free Apple Developer Account](http://developer.apple.com)
-- your IOS device 
+- Your IOS device 
 
-Building INDS
+Building iNDS
 ===================
 
 Getting the Source
