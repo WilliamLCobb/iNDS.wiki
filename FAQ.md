@@ -22,6 +22,8 @@ Q: Why isn't there an emulator for XYZ console on iPhone???
 
 A: Could be that no one has gotten around to making it or that IOS devices aren't powerful enough. There is also the possibility that an emulation core doesn't exist for the console since most emulators on IOS are ports of other emulators on computers . (Generally consoles after the 6th generation of gaming are too powerful to be emulated on IOS devices with the exception of the Wii). Peak around see if you can figure out a reason.
 
-Q: What website can I use to find roms?
+Q: Where do I get ROMs?
 
-A: Because of legal and ethical reasons which could risk the Developer of this application, we do not give rom websites. This is why the search feature in INDS sends you to Google. There are countless YouTube videos and tutorials which show good examples of rom websites.
+A: Technically you are only allowed to get ROMs by using a device to backup your game cards. But because these devices are expensive and/or hard to come by people use ROM websites to download ROMs. Though because of legal and ethical reasons which could pose a risk the developer of this application, we do not provide links to these sites. This is why the search feature in INDS sends you to Google. There are countless YouTube videos and tutorials which show good examples of rom websites.
+
+iNDS does not support the piracy of ROMs. If you are downloading ROMs you do not own physical or digital copies of you are pirating and should be aware of this. ROM hacks however fall under a grey area and **_should_** be safe to download if you own a physical copy or not.
