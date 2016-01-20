@@ -65,21 +65,21 @@ Build services
 -----------------
 iEmulators
 This method requires that the uploaded version does not have a revoked certificate.
-1. Visit (http://iEmulators.com/) 
-2. Go to the "Apps Section" and scroll until you see "iNDS", tap it
-3. Tap "Download Page"
-4. Tap "iNDS" again.
-5. Hit install followed by "Install iNDS"
-6. Wait for the app to download fully, do not open it.
-7. Go to your Settings app, general, device management (formally profiles) find the profile for iNDS, and accept the profile.
-8. Open the iNDS app on your Homescreen and enjoy. 
+- Visit (http://iEmulators.com/) 
+- Go to the "Apps Section" and scroll until you see "iNDS", tap it
+- Tap "Download Page"
+- Tap "iNDS" again.
+- Hit install followed by "Install iNDS"
+- Wait for the app to download fully, do not open it.
+- Go to your Settings app, general, device management (formally profiles) find the profile for iNDS, and accept the profile.
+- Open the iNDS app on your Homescreen and enjoy. 
 
 NOTE: This method is not guaranteed by the developer of this app please do not open issues for it. If the certificate does get revoked and you do not have Dropbox Sync enabled but wish to keep your save files you will have to leave the app UNDELETED until it gets a new certificate. Check weekly or follow iEmulators' twitter.
 
 Build store
-1 go to (http://builds.io)
-2 create account (this does require a payment to be made)
-3 download INDS
+- go to (http://builds.io)
+- create account (this does require a payment to be made)
+- download INDS
 
 Updating
 --------
