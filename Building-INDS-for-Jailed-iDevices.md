@@ -7,6 +7,8 @@ Contents
     - [Updating Previous Checkouts](#updating-previous-checkouts)
     - [Building for iOS](#building-for-ios)
     - [Updating](#updating)
+    - [Third Party](#Third-Party)
+
 
 Requirements
 ============
@@ -61,7 +63,7 @@ Building for iOS
 - INDS will compile and run on your iOS device.
 - Close INDS and unplug your device, you're done. Enjoy!
 
-Build services 
+Third Party 
 -----------------
 iEmulators
 This method requires that the uploaded version does not have a revoked certificate.
