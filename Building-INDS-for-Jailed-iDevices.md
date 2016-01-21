@@ -80,7 +80,7 @@ NOTE: This method is not guaranteed by the developer of this app please do not o
 Build store
 - go to (http://builds.io)
 - create account (this does require a payment to be made)
-- download INDS
+- follow build store instructions and download INDS
 
 Updating
 --------
