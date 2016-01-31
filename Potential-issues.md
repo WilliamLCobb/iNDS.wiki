@@ -2,10 +2,10 @@ Debug or Development Build(s)
 -----------------
 iNDS Debug builds are currently represented by bug icon in the bottom left corner of the icon. If you are running this version of the app you are more likely to run into unstable code which may cause issues with emulation, saving, etc. it is advised that you stay away from these version unless you are aware of the risks involved with it.
 
-![](http://i166.photobucket.com/albums/u85/pmp174/Screen%20Shot%202016-01-31%20at%206.33.38%20PM_zpsgltt7qmo.png)
+![](http://i166.photobucket.com/albums/u85/pmp174/Screen%20Shot%202016-01-31%20at%206.39.46%20PM_zpspqj8v7v7.png)
 _The iNDS icon with the development thumbnail._
 
-If your copy of iNDS does have a bug on the lower left corner of the app icon and you built it yourself from Xcode you should go into the scheme menu and change the configuration to release **not** debug. (The thumbnail on the scheme button will always have the bug but if you are using the correct configuration it will not be present when installed on the device)
+If your copy of iNDS does have a bug on the bottom left corner of the app icon and you built it yourself from Xcode you should go into the scheme menu and change the configuration to release **not** debug. (The thumbnail on the scheme button will always have the bug but if you are using the correct configuration it will not be present when installed on the device)
 
 Not Described Above?
 -----------------
