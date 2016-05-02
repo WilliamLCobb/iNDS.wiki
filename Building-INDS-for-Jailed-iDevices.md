@@ -12,11 +12,11 @@ Contents
 Requirements
 ============
 
-- A Computer running OS X (Preferably running the latest version of OS X)
+- A Mac (or computer with VMware and OS X El Capitan Virtual Disk)
 - Xcode 7+
 - iOS 9 SDK 
 - [Free Apple Developer Account](http://developer.apple.com)
-- Your IOS device 
+- Your iOS device 
 
 Building iNDS
 ===================
@@ -44,7 +44,7 @@ git pull origin master
 
 If all else fails, delete the INDS folder and start over. Git is hard if you don't know what you're doing, but cloning from scratch is by far the easiest and fastest option when things go wrong.
 
-Alternatively, you could use a GUI Git client, like [Github Dektop](https://desktop.github.com/) - but it wouldn't be the easiest method.
+Alternatively, you could use a GUI Git client, like [Github Desktop](https://desktop.github.com/) - but it wouldn't be the easiest method.
 
 Building for iOS
 -----------------
@@ -56,7 +56,8 @@ Building for iOS
 ![](http://i166.photobucket.com/albums/u85/pmp174/Screen%20Shot%2086_zpsvuhi1sbe.png)
 - Select **'INDS'** from the Scheme menu
 - Select your connected iOS device from the device menu
-- make sure you are using the Release configuration 
+- Use the AppIcon instead of AppIconDebug, and delete the .debug suffix from the Bundle ID.
+- Make sure you are using the Release configuration (by default you should be).
 - Hit the Run button.
 - You might see a message saying there are no signing identities found. Just press "Fix it" and rebuild.
 - INDS will compile and run on your iOS device.
