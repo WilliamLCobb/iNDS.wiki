@@ -2,7 +2,7 @@ Option 1: Cydia
 ===================
 If you're jailbroken, please add the following source: http://www.williamlcobb.com/repo
 
-Download iNDS from the repository.
+Download iNDS from the repository. You must be running on iOS 8.1 to do this.
 
 Option 2: Compile and install iNDS using the Makefile
 ===================
