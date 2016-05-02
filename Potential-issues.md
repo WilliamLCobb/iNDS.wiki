@@ -1,6 +1,6 @@
 Debug or Development Build(s)
 -----------------
-iNDS Debug builds are currently represented by bug icon in the bottom left corner of the icon. If you are running this version of the app you are more likely to run into unstable code which may cause issues with emulation, saving, etc. it is advised that you stay away from these version unless you are aware of the risks involved with it.
+iNDS Debug builds are currently represented by a bug icon in the bottom left corner of the icon. If you are running this version of the app, you are more likely to run into unstable code which may cause issues with emulation, saving, etc. It is advised that you stay away from these versions unless you're aware of the risks involved with it.
 
 ![](http://i166.photobucket.com/albums/u85/pmp174/Screen%20Shot%202016-01-31%20at%206.39.46%20PM_zpspqj8v7v7.png)
 _The iNDS icon with the development thumbnail._
@@ -25,6 +25,7 @@ Please do not open issues about the following topics:
 
 - Slow performance (Unless within reason)
 - Crashing on older devices with 256MB of RAM (Anything prior to iPhone 4 devices.)
+- Will not install on iOS 7 (iOS 8.1 or above required.)
 Your issue ticket will be closed if you fail to follow the above instructions.
 
 If you encounter an issue with a specific rom go to https://github.com/WilliamLCobb/iNDS/issues/56 and follow the directions.
