@@ -55,10 +55,10 @@ Building for iOS
 
 ![](http://i166.photobucket.com/albums/u85/pmp174/Screen%20Shot%2086_zpsvuhi1sbe.png)
 - Select **'INDS'** from the Scheme menu
-- Select your connected iOS device from the device menu
+- Select your connected iOS device from the device menu (Product > Destination)
 - Use the AppIcon instead of AppIconDebug, and delete the .debug suffix from the Bundle ID.
-- Make sure you are using the Release configuration (by default you should be).
-- Hit the Run button.
+- Go to Product > Scheme > Edit Scheme and check to see if Run is set to release configuration. If not, change it.
+- Hit the Run button. It looks like a play button.
 - You might see a message saying there are no signing identities found. Just press "Fix it" and rebuild.
 - INDS will compile and run on your iOS device.
 - Close INDS and unplug your device, you're done. Enjoy!
