@@ -61,7 +61,9 @@ Building for iOS
 - Hit the Run button. It looks like a play button.
 - You might see a message saying there are no signing identities found. Just press "Fix it" and rebuild.
 - INDS will compile and run on your iOS device.
-- Close INDS and unplug your device, you're done. Enjoy!
+- Go to Settings > General > Profiles and Device Management > Your Apple ID and press "Trust."
+- Confirm you want to trust this.
+- Close iNDS and unplug your device, you're done. Enjoy!
 
 Third Party 
 -----------------
